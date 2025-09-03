@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c0e16;
+            color: #E5E7EB;
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #60a5fa, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="mx-auto max-w-7xl space-y-12">
+
+        <!-- Header Section -->
+        <header class="text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-2">Campus Management System</h1>
+            <p class="text-xl md:text-2xl text-gray-400 text-gradient">A Detailed Look at the Technology Stack</p>
+        </header>
+
+        <!-- Executive Summary Section -->
+        <section class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-800">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-3/4 md:pr-8">
+                    <h2 class="text-3xl font-bold text-white mb-4">Executive Summary</h2>
+                    <p class="text-gray-300 leading-relaxed">
+                        The proposed system is a robust, scalable, and secure platform designed to manage the entire student lifecycle within a campus environment. It is built on a modern, full-stack JavaScript ecosystem. The architecture is designed to handle multiple user roles (students, faculty, and admins), provide real-time updates, and leverage artificial intelligence for enhanced user experience. The cloud-native approach ensures high availability and performance.
+                    </p>
+                </div>
+                <div class="mt-8 md:mt-0 md:w-1/4 flex-shrink-0">
+                    <img src="https://placehold.co/200x200/1E3A8A/ffffff?text=Cloud+Architecture" alt="Cloud Architecture" class="w-full rounded-full border-4 border-gray-700 shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Frontend Section -->
+        <section class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-800">
+            <h2 class="text-3xl font-bold text-white mb-6">Frontend Architecture</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-blue-400 mr-3">🌐</span>
+                        <h3 class="text-xl font-semibold text-white">Web Portal</h3>
+                    </div>
+                    <p class="text-gray-300">Built with **React.js** and **Next.js** for server-side rendering and efficient routing.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-blue-400 mr-3">📱</span>
+                        <h3 class="text-xl font-semibold text-white">Mobile App</h3>
+                    </div>
+                    <p class="text-gray-300">Developed using **Expo** and **React Native** for a single codebase on iOS and Android.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-blue-400 mr-3">🎨</span>
+                        <h3 class="text-xl font-semibold text-white">UI/UX</h3>
+                    </div>
+                    <p class="text-gray-300">Utilizes **TailwindCSS**, **ShadCN**, and **Framer Motion** for modern design and animations.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-blue-400 mr-3">📊</span>
+                        <h3 class="text-xl font-semibold text-white">Analytics</h3>
+                    </div>
+                    <p class="text-gray-300">Interactive charts and visualizations created with **Chart.js**.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-blue-400 mr-3">📦</span>
+                        <h3 class="text-xl font-semibold text-white">State Management</h3>
+                    </div>
+                    <p class="text-gray-300">**Redux** is used for centralized, consistent handling of user data.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Backend & API Services Section -->
+        <section class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-800">
+            <h2 class="text-3xl font-bold text-white mb-6">Backend & API Services</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-purple-400 mr-3">🔧</span>
+                        <h3 class="text-xl font-semibold text-white">REST APIs</h3>
+                    </div>
+                    <p class="text-gray-300">Powered by **Node.js** and **Express.js** to handle all data operations.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-purple-400 mr-3">⚡</span>
+                        <h3 class="text-xl font-semibold text-white">Real-time Services</h3>
+                    </div>
+                    <p class="text-gray-300">**Socket.IO** enables instant notifications for updates and announcements.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-purple-400 mr-3">🔒</span>
+                        <h3 class="text-xl font-semibold text-white">CORS</h3>
+                    </div>
+                    <p class="text-gray-300">Configured to ensure secure API access for all applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Database & Security Section -->
+        <section class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-800">
+            <h2 class="text-3xl font-bold text-white mb-6">Database & Security</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-lime-400 mr-3">💾</span>
+                        <h3 class="text-xl font-semibold text-white">Database</h3>
+                    </div>
+                    <p class="text-gray-300">**PostgreSQL** is used as the single source of truth, hosted on **Neon Console**.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-lime-400 mr-3">🧬</span>
+                        <h3 class="text-xl font-semibold text-white">ORM</h3>
+                    </div>
+                    <p class="text-gray-300">**Drizzle ORM** provides a strongly-typed, easy-to-maintain database layer.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-lime-400 mr-3">🔐</span>
+                        <h3 class="text-xl font-semibold text-white">Authentication</h3>
+                    </div>
+                    <p class="text-gray-300">**Firebase Authentication** simplifies login with multiple methods like Google SSO.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-lime-400 mr-3">🔑</span>
+                        <h3 class="text-xl font-semibold text-white">Access Control</h3>
+                    </div>
+                    <p class="text-gray-300">**JWT Tokens** and **RBAC** ensure secure, role-based access for all users.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI & Integrations Section -->
+        <section class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-800">
+            <h2 class="text-3xl font-bold text-white mb-6">AI, Automation & Integrations</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-orange-400 mr-3">🤖</span>
+                        <h3 class="text-xl font-semibold text-white">AI Services</h3>
+                    </div>
+                    <p class="text-gray-300">Includes a **Gemini API**-powered chatbot, an AI Resume Builder, and a Recommender System.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-orange-400 mr-3">🔌</span>
+                        <h3 class="text-xl font-semibold text-white">Third-Party APIs</h3>
+                    </div>
+                    <p class="text-gray-300">Integrations with MOOC platforms and GitHub for data verification and enrichment.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg transition-all duration-300 hover:shadow-2xl hover:scale-105 transform cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <span class="text-3xl text-orange-400 mr-3">☁️</span>
+                        <h3 class="text-xl font-semibold text-white">Cloud Deployment</h3>
+                    </div>
+                    <p class="text-gray-300">Hosted on **AWS** or **Render** with automated **CI/CD** pipelines using **GitHub Actions**.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="bg-gray-900 p-8 rounded-xl shadow-lg border border-gray-800">
+            <h2 class="text-3xl font-bold text-white mb-6 text-center">How It All Works Together</h2>
+            <div class="flex flex-col items-center">
+                <p class="text-center text-gray-300 leading-relaxed mb-6 max-w-2xl">
+                    The user interacts with the system through the **Frontend**, which communicates with the **Backend** via REST APIs. The Backend processes the request and interacts with the **Database** to read or write data. **Socket.IO** pushes real-time updates back to the frontend. **Firebase Authentication** handles the initial login, and **JWT** secures all subsequent interactions. The **AI** services and **Integrations** act as powerful extensions, either providing information (chatbot) or enriching user profiles (GitHub, MOOC APIs). All of this is deployed on the cloud with **AWS/Render**, and the entire process is automated with **CI/CD**.
+                </p>
+                <img src="https://placehold.co/400x250/1E3A8A/ffffff?text=Data+Flow+Diagram" alt="Data Flow Diagram" class="w-full max-w-2xl rounded-xl border-4 border-gray-700 shadow-xl">
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 text-sm mt-12">
+            <p>&copy; 2025 Campus Management System. All rights reserved.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
